@@ -35,5 +35,31 @@ A classical theorem by Hermann Minkowski uses the set $\mathfrak{U}(p)$ to estab
 ```
 ---
 
+## Our Work
+
+We begin with a simple observation: $`\mathfrak{U}(p)`$ resembles an $n-1$-dimensional hypercube and may thus have an underlying geometry. Our primary goal is to examine whether this geometry exhibits certain patterns irrespective of dimension. If so, we seek to compute "dense" lattices in high dimensions by leveraging observations made in lower dimensions.
+
+Below, we plot the relative density of points inside $`\mathfrak{U}(p)`$ to illustrate the geometric nature of the set.
+
+<br>
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/347bbe75-51d7-402b-9cea-fd1b3d001915" width="500">
+</p>
+
+<p align="center">
+Sequential plot of $\mathfrak{U}(p)$ density in dimension $3$, with $p$ ranging from $2$ to $99$.
+</p>
+
+<br>
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/c0442d49-2039-4053-8c4e-0778507b9d12" width="500">
+</p>
+
+<p align="center">
+$\mathfrak{U}(99)$ density in dimension $4$. Each frame is a "slice" of a 3-dimensional cube.
+</p>
+
 
 
