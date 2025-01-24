@@ -26,7 +26,7 @@ and a given vector $`\mathfrak{a}\in\mathfrak{U}(p)`$, define the lattice basis 
 ```
 <br>
 
-A classical theorem by Hermann Minkowski uses the set $\mathfrak{U}(p)$ to establish a lower bound for the density of lattice packings. No significant improvements over this bound are known to date.
+A classical theorem by Hermann Minkowski and Edmund Hlawka uses the set $\mathfrak{U}(p)$ to establish a lower bound for the density of lattice packings. No significant improvements over this bound are known to date.
 
 ---
 **Theorem (Minkowski-Hlawka).** For sufficiently large $p$, there exists $`\mathfrak{a}\in\mathfrak{U}(p)`$ for which $`\mathfrak{B}(p, a)`$ satisfies 
