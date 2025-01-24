@@ -10,18 +10,18 @@ This fact allows us to define a _sphere packing_ on $\Lambda$. At each vector in
 
 
 ## Minkowski's Bound
-Fix a prime $p$ and let $\mathfrak{U}(p)$ be the set of vectors  
+For dimension $n$, fix a prime $p$ and let $\mathfrak{U}(p)$ be the set of vectors  
 ```math
 \mathfrak{U}(p) := \left\{\begin{bmatrix}1 \\ u_2 \\ u_3 \\ \vdots \\ u_n \end{bmatrix} \quad:\quad u_i\in \mathbb{Z},\, 0\leq u_i < p \right\}
 ```
 and a given vector $`\mathfrak{a}\in\mathfrak{U}(p)`$, define the lattice basis $`\mathfrak{B}(p, a)`$ given by
 ```math
 \mathfrak{B}(p, a) := \begin{bmatrix}
-\vdots & 0 & 0 & & 0 \\
-\vdots & p & 0 & \cdots & 0 \\
-\mathfrak{a} & 0 & p & & 0 \\
-\vdots & \vdots & \vdots & \ddots & \vdots \\
-\vdots & 0 & 0 & \cdots & p
+& 0 & 0 & 0 & 0 \\
+\vert & p & 0 & 0 & 0 \\
+\mathfrak{a} & 0 & p & 0 & 0 \\
+\vert & \vdots & \vdots & \ddots & \vdots \\
+& 0 & 0 & 0 & p
 \end{bmatrix}.
 ```
 <br>
