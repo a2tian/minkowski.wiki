@@ -14,7 +14,7 @@ For dimension $n$, fix a prime $p$ and let $\mathfrak{U}(p)$ be the set of vecto
 ```math
 \mathfrak{U}(p) := \left\{\begin{bmatrix}1 \\ u_2 \\ u_3 \\ \vdots \\ u_n \end{bmatrix} \quad:\quad u_i\in \mathbb{Z},\, 0\leq u_i < p \right\}
 ```
-and a given vector $`\mathfrak{a}\in\mathfrak{U}(p)`$, define the lattice basis $`\mathfrak{B}(p, a)`$ given by
+and for a given vector $`\mathfrak{a}\in\mathfrak{U}(p)`$, define the lattice basis $`\mathfrak{B}(p, a)`$ given by
 ```math
 \mathfrak{B}(p, a) := \begin{bmatrix}
 & 0 & 0 & 0 & 0 \\
